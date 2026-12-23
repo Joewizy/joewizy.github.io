@@ -236,17 +236,18 @@ export default function Portfolio() {
               </FeaturedCard>
 
               <FeaturedCard
-                title="KhoopDeFi"
-                status="live · bnb chain"
+                title="Agent Evaluation Dashboard"
+                status="live · AI"
                 statusColor="#56e1c4"
-                desc="A cycle-based payout protocol on BNB Chain with a strict FIFO queue. I built the payout system around constant-time slot processing to avoid unbounded iteration and keep gas usage predictable as the queue grows."
-                tags={["Solidity", "Gas-optimized", "BNB Chain"]}
-                primary={{ label: "live site", href: "https://khoop-defi.com/" }}
+                desc="Scores AI agent runs on groundedness, correctness, data leaks, step failures, cost and latency, then shows what failed and the evidence for it. On 200 human-labelled RAGTruth answers, its hallucination check reached 85% recall, against 58% for DeepEval."
+                tags={["Python", "FastAPI", "Next.js", "LLM evaluation"]}
+                primary={{ label: "live site", href: "https://ai-agent-evaluation-dashboard.vercel.app" }}
+                secondary={{ label: "source", href: "https://github.com/Joewizy/ai-agent-evaluation-dashboard" }}
               >
                 <div className="grid grid-cols-3 gap-3 border-t border-[#1e2833] pt-4">
-                  <MiniStat value="O(1)" label="slot processing" />
-                  <MiniStat value="FIFO" label="queue" />
-                  <MiniStat value="Predictable" label="gas costs" />
+                  <MiniStat value="85%" label="my recall" />
+                  <MiniStat value="58%" label="DeepEval recall" />
+                  <MiniStat value="200" label="labelled answers" />
                 </div>
               </FeaturedCard>
 
