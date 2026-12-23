@@ -499,7 +499,7 @@ function ProjectCard({ title, desc, tags, live, code }) {
 const JOBS = [
   {
     org: "DeFi Lords",
-    title: "Lead Smart Contract Engineer",
+    title: "Blockchain Engineer",
     period: "Aug 2025 — May 2026",
     bullets: [
       "Led a borrowing and lending protocol with vaults and liquidation systems.",
